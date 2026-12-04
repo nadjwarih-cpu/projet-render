@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Presentation de l'universite</h2>
+<p>L'Universite de Boumerdes (UMBB) est un etablissement d'enseignement superieur consacre aux sciences et aux technologies. Elle accueille des etudiants et des enseignants, et propose des formations dans quatre departements : Informatique, Mathematiques, Science de la matiere et Physique.</p>
+<p>Sa mission est de former des cadres competents, de developper la recherche scientifique et de rester ouverte sur la societe. Ce site permet aux etudiants, aux enseignants et aux visiteurs de consulter les departements et les annonces (donnees fictives).</p>
+
+<h2>Annonces recentes</h2>
+{% for a in news %}
+<div class="carte">
+<h3>{{ a[1] }}</h3>
+<p>{{ a[2] }}</p>
+</div>
+{% endfor %}
+
+<h2>Contact</h2>
+<div class="carte">
+<p>Secretariat general : 05300000</p>
+<p>Service de la scolarite : 20 00 01</p>
+<p>Bibliotheque : 20 34 00 02</p>
+<p>Courrier : contact@umbb.dz</p>
+<p><small>umbb
+</small></p>
+</div>
+{% endblock %}

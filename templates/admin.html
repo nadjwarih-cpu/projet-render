@@ -1,0 +1,19 @@
+
+{% extends "base.html" %}
+{% block content %}
+<h2>Ajouter une annonce</h2>
+<form method="post" action="/admin/add">
+  <input name="title" placeholder="Titre" required>
+  <input name="content" placeholder="Contenu" required>
+  <button>Ajouter</button>
+</form>
+<h2>Modifier ou supprimer</h2>
+{% for a in news %}
+<form method="post" action="/admin/edit/{{ a[0] }}">
+  <input name="title" value="{{ a[1] }}" required>
+  <input name="content" value="{{ a[2] }}" required>
+  <button>Modifier</button>
+  <button formaction="/admin/delete/{{ a[0] }}">Supprimer</button>
+</form>
+{% endfor %}
+{% endblock %}

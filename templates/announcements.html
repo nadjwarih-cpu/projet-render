@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Annonces</h2>
+{% for a in news %}
+<div class="carte">
+<h3>{{ a[1] }}</h3>
+<p>{{ a[2] }}</p>
+</div>
+{% endfor %}
+{% endblock %}
